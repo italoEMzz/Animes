@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistir Apotecária</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <style>
+      body { margin: 0; background-color: #0c0c0c; color: white; font-family: 'Poppins', sans-serif; }
+      .player-container { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; }
+      .player-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+      .back-link { display: inline-block; padding: 10px 20px; background-color: #FFCC00; color: black; text-decoration: none; font-weight: 700; border-radius: 5px; margin: 20px; }
+    </style>
+  </head>
+  <body>
+    <a href="index.html" class="back-link">← Voltar</a>
+    <div class="player-container">
+        <iframe 
+            src="https://playerflixapi.com/serie/220542" 
+            allowfullscreen 
+            allow="autoplay; encrypted-media; fullscreen" 
+            frameborder="0">
+        </iframe>
+    </div>
+    <h2 style="padding: 0 20px;">O Diário de uma Apotecária</h2>
+  </body>
+</html>
